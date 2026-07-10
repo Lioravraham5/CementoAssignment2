@@ -20,7 +20,7 @@ export const TableToolbar: React.FC<TableToolbarProps> = ({
 }) => {
   return (
     <div className={styles.toolbar}>
-      <h2 className={styles.title}>Dynamic Data Table</h2>
+      <h2 className={styles.title}>Columns Visibility Filter</h2>
       <ColumnVisibilityMenu
         columns={columns}
         visibleColumnIds={visibleColumnIds}
