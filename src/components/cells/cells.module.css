@@ -1,0 +1,42 @@
+.cellContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  /* Prevent text from touching the borders of the cell */
+  padding: 0 8px; 
+  box-sizing: border-box;
+}
+
+.baseInput {
+  width: 100%;
+  height: 100%;
+  /* Invisible border by default to look like plain text */
+  border: 1px solid transparent; 
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  /* Smooth transition for the hover/focus effect */
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.baseInput:hover {
+  /* Hint to the user that the cell is editable */
+  border-color: #d1d5db; 
+}
+
+.baseInput:focus {
+  /* Clear indication of active editing */
+  border-color: #3b82f6; 
+  background-color: #ffffff;
+}
+
+.checkboxInput {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
